@@ -72,6 +72,19 @@ export default function RootLayout({
   return (
     <html lang="vi" suppressHydrationWarning>
       <head>
+        {/* Site name shown by Google above the URL (otherwise it falls back to "is-a.dev") */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: siteConfig.name,
+              alternateName: ["Phạm Quốc Hoàng", "hoangpham.is-a.dev"],
+              url: `${siteConfig.origin}/`,
+            }),
+          }}
+        />
         {/* Before first paint: hide lists that will switch to a remembered filter, to avoid a visible jump */}
         <script
           dangerouslySetInnerHTML={{
