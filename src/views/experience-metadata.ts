@@ -22,7 +22,7 @@ export function experienceMetadata(locale: Locale = "en"): Metadata {
       title,
       description,
       url: `${siteConfig.siteUrl}${localePath(locale, "/experience")}`,
-      siteName: siteConfig.name,
+      siteName: siteConfig.siteName,
       images: [{ url: og, width: 1800, height: 1000, alt: title }],
       type: "website",
       locale: ogLocale(locale),

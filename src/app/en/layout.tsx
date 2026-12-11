@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: text.title,
     description: text.description,
     url: `${siteConfig.origin}/en`,
-    siteName: siteConfig.name,
+    siteName: siteConfig.siteName,
     images: [{ url: siteConfig.og, width: 2880, height: 1800, alt: siteConfig.name }],
     type: "website",
     locale: "en_US",

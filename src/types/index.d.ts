@@ -1,5 +1,7 @@
 export type SiteConfig = {
   name: string;
+  // Site name for search engines (Google shows it above the URL)
+  siteName: string;
   title: string;
   description: string;
   origin: string;

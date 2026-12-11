@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: text.title,
     description: text.description,
     url: siteConfig.origin,
-    siteName: siteConfig.name,
+    siteName: siteConfig.siteName,
     images: [
       {
         url: siteConfig.og,
@@ -79,8 +79,8 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: siteConfig.name,
-              alternateName: ["Phạm Quốc Hoàng", "hoangpham.is-a.dev"],
+              name: siteConfig.siteName,
+              alternateName: [siteConfig.name, "Phạm Quốc Hoàng", "hoangpham.is-a.dev"],
               url: `${siteConfig.origin}/`,
             }),
           }}
